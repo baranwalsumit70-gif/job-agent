@@ -359,6 +359,12 @@ def main():
     (OUTPUT_DIR / f"{today}.json").write_text(json.dumps(fresh, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Saved output/{today}.html")
 
+    # Update the web page (docs/index.html, served by GitHub Pages)
+    if not args.mock or os.getenv("MOCK_SITE"):
+        from site_builder import update_site
+        total = update_site([dict(j) for j in fresh], today, cfg.get("site_keep_days", 30))
+        print(f"Web page updated: docs/index.html ({total} jobs from the last {cfg.get('site_keep_days', 30)} days)")
+
     # Deliver
     if not args.no_send and (fresh or cfg.get("send_when_empty", False)):
         subject = f"🎯 {len(fresh)} new jobs for you: {date_str}"

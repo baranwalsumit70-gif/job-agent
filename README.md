@@ -13,6 +13,11 @@ GitHub Actions (7:43 AM IST daily)
         └─ remember shown jobs in data/seen.json
 ```
 
+## 🌐 Web page
+Every run also updates `docs/index.html`, a searchable page of all jobs from the last 30 days. It has filters, a "New" badge, and an "Applied" checkbox that your browser remembers.
+To turn it on: go to **Settings → Pages**, set **Source: Deploy from a branch**, then **Branch: main / docs**, and click **Save**.
+Your link will be: https://baranwalsumit70-gif.github.io/job-agent/
+
 ## Files
 | File | What it is |
 |---|---|

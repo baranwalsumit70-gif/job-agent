@@ -48,6 +48,6 @@ jobs:
         run: |
           git config user.name "job-agent-bot"
           git config user.email "job-agent-bot@users.noreply.github.com"
-          git add data/seen.json output/ || true
+          git add data/seen.json output/ docs/ || true
           git commit -m "Job digest $(date +%F)" || echo "Nothing to commit"
           git push || echo "Push skipped"
