@@ -21,7 +21,12 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import yaml
+
 from site_builder import JOBS_FILE, update_site
+
+# Sumit's rule: only show listings that were actually opened and confirmed live.
+KEEP_UNVERIFIED = bool(yaml.safe_load(open(Path(__file__).parent / "config.yaml")).get("keep_unverified_links", False))
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -70,7 +75,7 @@ def check(job):
 
     text = visible_text(body)
     for p in DEAD_PHRASES:
-        if p in text[:20000]:
+        if p in text:
             return "dead", f'page says "{p}"'
 
     # Redirected to a generic jobs/home page instead of the listing
@@ -87,7 +92,7 @@ def main():
     for j in jobs:
         state, why = check(j)
         print(f"[{state:10}] {j.get('title','')[:55]:55} {why}")
-        if state == "dead":
+        if state == "dead" or (state == "unverified" and not KEEP_UNVERIFIED):
             removed.append((j, why))
             continue
         j["verified"] = today if state == "ok" else "unverified"

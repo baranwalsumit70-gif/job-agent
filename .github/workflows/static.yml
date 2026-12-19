@@ -32,7 +32,7 @@ jobs:
           python-version: "3.12"
 
       - name: Check every job link (remove 404 / closed / expired)
-        run: python verify_links.py
+        run: pip install -q pyyaml && python verify_links.py
 
       - name: Save the cleaned list
         run: |
