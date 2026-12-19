@@ -25,4 +25,6 @@ health-records app.
 ## What I want
 - First choice: **junior AI Product Designer** at a company building AI products, remote preferred, 10 LPA or more
 - Also: product / UX designer, design faculty roles, OSP fiber design with an automation angle, and government posts
+- Also: Project Associate / research project posts, public-sector UI/UX roles, and PhD admissions in Design/HCI
+- **Region preference: North India** (Delhi NCR, Punjab/Chandigarh, Haryana, UP, Uttarakhand, Himachal, Rajasthan)
 - Not: senior/lead roles, maintenance-only work, sales, or unpaid roles

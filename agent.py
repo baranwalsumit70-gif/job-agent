@@ -122,6 +122,7 @@ Category: **{search['name']}**
 
 Search terms you can use (mix and vary them): {', '.join(search['queries'])}
 Locations: {', '.join(search.get('locations', cfg['default_locations']))}
+Preferred region (rank higher): {cfg.get('preferred_region', 'any')}
 
 ## Where to look
 Search the OPEN WEB, not just one job board. Good sources:

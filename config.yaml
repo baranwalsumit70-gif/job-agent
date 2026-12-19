@@ -16,13 +16,19 @@ send_when_empty: false   # send a "nothing new today" email?
 
 default_locations: ["Remote", "Delhi NCR", "Bengaluru", "India"]
 
+# Region preference: rank jobs here higher (+1 to +2 fit) when other things are equal
+preferred_region: "North India - Delhi NCR, Noida, Gurugram, Chandigarh/Mohali, Punjab, Haryana, Uttar Pradesh (Lucknow, Kanpur, Gorakhpur, Varanasi), Uttarakhand (Roorkee), Himachal (Mandi), Rajasthan (Jodhpur, Jaipur), J&K"
+
 preferred_sources:
   - Company careers pages (Greenhouse, Lever, Ashby, Workable, Keka, Darwinbox sites)
   - Wellfound (AngelList Talent), YC Work at a Startup
-  - LinkedIn Jobs, Naukri, Instahyre, Cutshort, Hirist
+  - LinkedIn Jobs (linkedin.com/jobs) and LinkedIn hiring posts, Naukri, Instahyre, Cutshort, Hirist
   - Remote boards - Remote OK, We Work Remotely, Working Nomads, Himalayas
   - Design boards - Dribbble Jobs, Behance Jobs, UXJobsBoard
   - Official sites for govt / institutes - upsc.gov.in, ssc.gov.in, nift.ac.in, nid.edu, spa.ac.in, IIT/NIT recruitment pages, employmentnews.gov.in
+  - Research / project posts - IIT, IIIT, NIT recruitment & project pages (iitd.ac.in, iitk.ac.in, iitr.ac.in, iitmandi.ac.in, iitj.ac.in, iiitd.ac.in, iitrpr.ac.in), CSIR labs, DRDO, C-DAC (cdac.in/careers), ICMR, IIT/NIT 'project positions' pages
+  - Public sector digital - negd.gov.in, dic.gov.in/careers, nic.in, nha.gov.in, uidai.gov.in, meity.gov.in, state e-governance societies
+  - PhD admissions - official institute admission pages only, with the application deadline
 
 avoid_keywords: ["unpaid", "commission only", "sales executive", "telecaller"]
 
@@ -90,3 +96,51 @@ searches:
       + M.Des graduate born in 1997 is eligible: UPSC posts, SSC, PSUs, Digital India / MeitY /
       NeGD UX roles, C-DAC, ISRO, DRDO. Include the last date to apply and check the age limit.
       Skip notifications whose last date has passed.
+
+  - name: Project Associate / Research
+    enabled: true
+    queries:
+      - project associate design IIT
+      - project associate UI UX recruitment
+      - research associate HCI design
+      - junior research fellow design project
+      - project scientist UX AR VR
+    locations: ["Delhi NCR", "Punjab", "Haryana", "Uttar Pradesh", "Uttarakhand", "Himachal", "Rajasthan", "India"]
+    instructions: |
+      Project Associate, Project Assistant, Research Associate, JRF/SRF, Project Engineer and
+      Project Scientist posts in sponsored research projects at IITs, IIITs, NITs, CSIR/DRDO/C-DAC
+      labs and central universities. Fields - design, UX/HCI, interaction design, AR/VR, product
+      design, electronics + design. M.Des + B.Tech (Electronics) holder. Include last date.
+      Prefer North India. Skip posts whose last date has passed.
+
+  - name: Public Sector UI/UX
+    enabled: true
+    queries:
+      - UI UX designer government contract
+      - NeGD UI UX designer
+      - Digital India Corporation UX designer
+      - C-DAC UI UX designer recruitment
+      - PSU UX designer vacancy
+    locations: ["Delhi NCR", "North India", "India"]
+    instructions: |
+      UI/UX, product design, design consultant and young professional roles in government and
+      public-sector bodies - NeGD, Digital India Corporation, NIC, C-DAC, NHA, UIDAI, MeitY,
+      ministries, PSUs, state e-governance societies, Smart City SPVs. 0-4 years preferred.
+      Include last date and age limit. Prefer North India. Skip closed notifications.
+
+  - name: PhD Admissions
+    enabled: true
+    queries:
+      - PhD admission design 2027
+      - PhD HCI admission India
+      - PhD design department admission open
+      - IIT PhD admission January 2027 design
+      - PhD interaction design India application
+    locations: ["India", "North India"]
+    instructions: |
+      OPEN PhD admission calls (application window currently open or opening soon) in Design,
+      HCI, Interaction Design, UX and related fields at IITs (Delhi, Kanpur, Roorkee, Mandi,
+      Jodhpur, Ropar, Guwahati, Bombay, Hyderabad), IIIT Delhi, NID, IISc, and good universities.
+      Treat each admission call as one "job": title = "PhD - <department>", company = institute,
+      deadline = last date to apply, url = official admissions page. Note fellowship if shown.
+      Prefer North India. Skip calls whose deadline has passed.
