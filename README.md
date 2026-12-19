@@ -14,7 +14,7 @@ GitHub Actions (7:43 AM IST daily)
 ```
 
 ## 🌐 Web page
-Every run also updates `docs/index.html`, a searchable page of all jobs from the last 30 days. It has filters, a "New" badge, and an "Applied" checkbox that your browser remembers.
+Every run also updates `docs/index.html`: a job board styled with the shadcn/ui design system (neutral theme, light/dark toggle), with a sidebar to jump between segments, filters, fit badges, "Closing soon" alerts and an "Applied" checkbox. It meets WCAG 2.2 AA (checked with axe). Openings whose last date has passed are removed automatically.
 To turn it on: go to **Settings → Pages**, set **Source: Deploy from a branch**, then **Branch: main / docs**, and click **Save**.
 Your link will be: https://baranwalsumit70-gif.github.io/job-agent/
 
