@@ -1,0 +1,92 @@
+# ============================================================
+# Job Hunter Agent: settings
+# Edit this file to change what the agent looks for.
+# ============================================================
+
+api:
+  model: claude-sonnet-5-5            # cheaper: claude-haiku-5-5 | smarter: claude-opus-5-5
+  web_search_tool: web_search_20250305
+  max_searches_per_category: 5        # each search costs ~$0.01
+
+max_age_days: 7          # only jobs posted / still open in the last N days
+max_jobs_per_search: 8   # max results per category per run
+min_fit_score: 6         # hide anything scored below this (1-10)
+remember_days: 60        # don't show the same job again for this many days
+send_when_empty: false   # send a "nothing new today" email?
+
+default_locations: ["Remote", "Delhi NCR", "Bengaluru", "India"]
+
+preferred_sources:
+  - Company careers pages (Greenhouse, Lever, Ashby, Workable, Keka, Darwinbox sites)
+  - Wellfound (AngelList Talent), YC Work at a Startup
+  - LinkedIn Jobs, Naukri, Instahyre, Cutshort, Hirist
+  - Remote boards - Remote OK, We Work Remotely, Working Nomads, Himalayas
+  - Design boards - Dribbble Jobs, Behance Jobs, UXJobsBoard
+  - Official sites for govt / institutes - upsc.gov.in, ssc.gov.in, nift.ac.in, nid.edu, spa.ac.in, IIT/NIT recruitment pages, employmentnews.gov.in
+
+avoid_keywords: ["unpaid", "commission only", "sales executive", "telecaller"]
+
+blocked_domains: []      # e.g. ["somespamjobsite.com"]
+
+# ------------------------------------------------------------
+# What to search for. Add, remove or turn off (enabled: false).
+# ------------------------------------------------------------
+searches:
+  - name: AI / Product / UI-UX Designer
+    enabled: true
+    queries:
+      - AI product designer junior
+      - product designer AI startup
+      - UI UX designer remote India
+      - conversational AI designer
+      - UX designer GenAI
+    locations: ["Remote (India)", "Remote (Global)", "Delhi NCR", "Bengaluru"]
+    instructions: |
+      Junior to mid-level (0-3 years) product / UX / UI designer roles, with priority on
+      companies building AI products (LLM apps, agents, AI tooling). Remote preferred, including
+      roles abroad that hire from India. Target pay is 10 LPA or more; rank higher when it's
+      shown and meets this. Avoid pure graphic-design or maintenance-only roles.
+
+  - name: Teaching / Design Faculty
+    enabled: true
+    queries:
+      - assistant professor design recruitment
+      - design faculty vacancy M.Des
+      - NIFT faculty recruitment
+      - NID faculty recruitment
+      - design instructor vacancy
+    locations: ["India"]
+    instructions: |
+      Faculty / instructor / teaching-associate posts in design (UX, interaction, product,
+      communication, industrial design) at NIFT, NID, SPA, IITs, IIITs, NITs, and good private
+      universities (e.g. UID, MIT-ID, Pearl, World University of Design). M.Des holder.
+      Include the application deadline. Only open recruitments.
+
+  - name: OSP Fiber / Redline Engineer
+    enabled: true
+    queries:
+      - OSP fiber design engineer
+      - FTTH design engineer
+      - redline drafter fiber
+      - outside plant engineer remote
+      - telecom GIS design engineer
+    locations: ["Remote", "Mohali", "Gurugram", "Noida", "Bengaluru", "Hyderabad", "India"]
+    instructions: |
+      OSP / FTTH fiber network design, redline drafting, QC and GIS roles (e.g. at Congruex,
+      Pearce, Amdocs, and US telecom design firms with India offices). Rank higher when the
+      role mixes telecom with automation/AI or tooling/UX work.
+
+  - name: Government Recruitment
+    enabled: true
+    queries:
+      - UPSC recruitment notification
+      - assistant director recruitment
+      - PSU recruitment design engineer
+      - government UX designer vacancy
+      - Employment News latest notifications
+    locations: ["India"]
+    instructions: |
+      Open central govt / PSU / autonomous-body recruitment for which a B.Tech (Electronics)
+      + M.Des graduate born in 1997 is eligible: UPSC posts, SSC, PSUs, Digital India / MeitY /
+      NeGD UX roles, C-DAC, ISRO, DRDO. Include the last date to apply and check the age limit.
+      Skip notifications whose last date has passed.
