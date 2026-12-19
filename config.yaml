@@ -9,6 +9,7 @@ api:
   max_searches_per_category: 5        # each search costs ~$0.01
 
 max_age_days: 7          # only jobs posted / still open in the last N days
+open_only: true          # never show openings whose last date has passed (also enforced in site_builder.py)
 max_jobs_per_search: 8   # max results per category per run
 min_fit_score: 6         # hide anything scored below this (1-10)
 remember_days: 60        # don't show the same job again for this many days

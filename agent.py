@@ -130,7 +130,7 @@ Search the OPEN WEB, not just one job board. Good sources:
 Prefer the company's own careers page or the official notification when you can find it.
 
 ## Rules
-- Only openings posted or still accepting applications in the last {cfg['max_age_days']} days. Skip expired listings and closed government notifications.
+- ONLY openings I can still apply to today. If a last date is shown it must be today or later (write it as 'DD Mon YYYY'). Skip expired, closed or 'upcoming' items. Without a deadline, only include if posted in the last {cfg['max_age_days']} days.
 - Skip senior/lead/manager/principal roles needing 5+ years unless the listing clearly accepts less.
 - Skip anything containing: {avoid}
 - Do not invent jobs, URLs or details. If you're unsure a field is right, leave it empty.
