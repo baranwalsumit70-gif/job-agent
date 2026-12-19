@@ -303,6 +303,8 @@ def main():
     ap.add_argument("--mock", action="store_true", help="use fake jobs, no API calls")
     ap.add_argument("--no-send", action="store_true", help="don't email / Telegram")
     ap.add_argument("--only", help="run just one category (name contains this text)")
+    ap.add_argument("--import-file", help="use jobs from this JSON file instead of calling the API "
+                                          "(used by the Claude scheduled task, no API key needed)")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -318,6 +320,9 @@ def main():
     all_jobs = []
     if args.mock:
         all_jobs = mock_jobs()
+    elif args.import_file:
+        all_jobs = json.loads(Path(args.import_file).read_text(encoding="utf-8"))
+        print(f"Imported {len(all_jobs)} jobs from {args.import_file}")
     else:
         if not os.getenv("ANTHROPIC_API_KEY"):
             sys.exit("ANTHROPIC_API_KEY is not set. Add it as an environment variable or GitHub secret.")
