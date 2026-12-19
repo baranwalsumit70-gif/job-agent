@@ -280,7 +280,9 @@ function card(j){
       <div style="min-width:0">
         <h3 id="${hid}"><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(title)}<span class="sr-only"> (opens in new tab)</span></a></h3>
         <div class="company">${esc(j.company)}</div>
-        <div class="badges">${fitBadge}${isNew(j)?'<span class="badge default">New</span>':""}${soon?'<span class="badge outline soon">Closing soon</span>':""}</div>
+        <div class="badges">${fitBadge}${isNew(j)?'<span class="badge default">New</span>':""}${soon?'<span class="badge outline soon">Closing soon</span>':""}${
+          j.verified && j.verified!=="unverified" ? `<span class="badge outline fit-hi" title="Listing page opened and checked automatically">✓ Link checked ${esc(j.verified)}</span>`
+          : j.verified==="unverified" ? '<span class="badge outline fit-mid" title="This site blocks automatic checks — open it to confirm">Link not auto-checked</span>' : ""}</div>
       </div>
       <div class="score"><b>${s}</b><small>/10</small><span class="sr-only"> fit score</span></div>
     </div>
