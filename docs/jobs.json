@@ -1,21 +1,5 @@
 [
  {
-  "title": "Product Designer – AI UX, Workflows, Insights",
-  "company": "Agentic AI company (name on listing)",
-  "location": "Mohali (On-site)",
-  "url": "https://ixdf.org/jobs/product-designer-ai-ux-workflows-india-mohali",
-  "source": "IxDF Jobs",
-  "posted": "2 days ago",
-  "deadline": "",
-  "salary": "",
-  "experience": "1–3 yrs",
-  "fit_score": 9,
-  "why": "Designing UX for AI agents & enterprise workflows, 1–3 yrs — your target AI product designer role",
-  "next_step": "Apply; highlight FiberDraft + AI agent work",
-  "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
- },
- {
   "title": "FTTH Designer / Planner",
   "company": "Pearce Services",
   "location": "Gurgaon / Mohali",
@@ -29,7 +13,9 @@
   "why": "Direct match to your Congruex OSP/FTTH design + QC experience",
   "next_step": "Apply; mention IQGeo/Aramis learning if needed",
   "category": "OSP Fiber / Redline Engineer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "Fiber Engineer",
@@ -45,7 +31,9 @@
   "why": "Fresh posting, OSP fiber design, near Delhi — Amdocs is on your target list",
   "next_step": "Apply early (first 10 applicants)",
   "category": "OSP Fiber / Redline Engineer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "unverified",
+  "verify_note": "HTTP 403 (site blocks automatic checks)"
  },
  {
   "title": "Product Designer",
@@ -61,7 +49,9 @@
   "why": "Indian-language AI company — strong match with your Boli call-translator and AI product design focus",
   "next_step": "Apply on company site; show Boli app case study",
   "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "PhD – IIT Delhi × University of Queensland Joint PhD (July 2027)",
@@ -77,7 +67,9 @@
   "why": "Open to design applicants; Delhi-based joint PhD — submit Expression of Interest",
   "next_step": "Pick a project/supervisor, submit EOI from 21 Dec",
   "category": "PhD Admissions",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "Product Designer (0–2 Years)",
@@ -93,39 +85,9 @@
   "why": "Junior-level, remote, Delhi listed — matches your level exactly",
   "next_step": "Apply with portfolio",
   "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
- },
- {
-  "title": "Product Designer (Voice AI Agents)",
-  "company": "Voice AI startup (name on listing)",
-  "location": "Bengaluru",
-  "url": "https://ixdf.org/jobs/product-designer-bengaluru-va4shv",
-  "source": "IxDF Jobs",
-  "posted": "2 weeks ago",
-  "deadline": "",
-  "salary": "",
-  "experience": "",
-  "fit_score": 8,
-  "why": "Designing how users build multilingual Voice AI agents — fits your Boli call-translator work",
-  "next_step": "Apply; show call translator app",
-  "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
- },
- {
-  "title": "Product Designer (2–4 yrs)",
-  "company": "SuperKalam (YC W23)",
-  "location": "Bengaluru",
-  "url": "https://www.ycombinator.com/companies/superkalam/jobs/gvVQ5BQ-product-designer-2-4yrs-experience",
-  "source": "YC Work at a Startup",
-  "posted": "",
-  "deadline": "",
-  "salary": "₹18–25 LPA",
-  "experience": "1+ yrs",
-  "fit_score": 8,
-  "why": "AI test-prep startup, pay well above 10 LPA; ties to your CEED mentoring",
-  "next_step": "Apply on YC",
-  "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "Design Faculty (Associate Senior Designer / Designer)",
@@ -141,23 +103,9 @@
   "why": "NID faculty hiring; values UI/UX + AI skills",
   "next_step": "Check deadline on careers.nid.edu and apply",
   "category": "Teaching / Design Faculty",
-  "found": "2026-12-19"
- },
- {
-  "title": "UI/UX Designer – AI Apps",
-  "company": "Company on listing",
-  "location": "Remote (India)",
-  "url": "https://ixdf.org/jobs/ui-ux-designer-ai-apps-remote-84bs6u",
-  "source": "IxDF Jobs",
-  "posted": "3 days ago",
-  "deadline": "",
-  "salary": "",
-  "experience": "Experienced",
-  "fit_score": 7,
-  "why": "Remote AI-app design role; check years of experience required",
-  "next_step": "Check requirements, apply",
-  "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "Product Designer",
@@ -173,7 +121,9 @@
   "why": "Remote, AI-assisted workflow; internships count toward experience",
   "next_step": "Apply",
   "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "Fiber Engineer – NIA",
@@ -189,39 +139,9 @@
   "why": "FTTH/FTTx design, BOM, splice diagrams — matches your skills",
   "next_step": "Apply",
   "category": "OSP Fiber / Redline Engineer",
-  "found": "2026-12-19"
- },
- {
-  "title": "UI/UX Designer (on-site project)",
-  "company": "Company on listing",
-  "location": "Delhi (On-site)",
-  "url": "https://ixdf.org/jobs/ui-ux-designer-indore-7kdb7l",
-  "source": "IxDF Jobs",
-  "posted": "2 days ago",
-  "deadline": "",
-  "salary": "",
-  "experience": "Min 3 yrs (degree-time work not counted)",
-  "fit_score": 6,
-  "why": "Delhi on-site project, Delhi/NCR preferred; experience rule may be tight",
-  "next_step": "Check if your post-degree experience fits, then apply",
-  "category": "Public Sector UI/UX",
-  "found": "2026-12-19"
- },
- {
-  "title": "Associate L1 – UX/UI Designer",
-  "company": "RMgX Technologies",
-  "location": "See listing",
-  "url": "https://jobs.smartrecruiters.com/rmgxtechnologiesllp/744000111030015",
-  "source": "SmartRecruiters (company careers)",
-  "posted": "",
-  "deadline": "",
-  "salary": "",
-  "experience": "0.5–1 yr (projects/internships count)",
-  "fit_score": 6,
-  "why": "Entry-level role at an AI-powered product engineering firm",
-  "next_step": "Apply",
-  "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "Product Designer",
@@ -237,6 +157,8 @@
   "why": "Remote B2B SaaS role; less AI focus",
   "next_step": "Apply",
   "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-19"
+  "found": "2026-12-19",
+  "verified": "2026-12-19",
+  "verify_note": "HTTP 200"
  }
 ]
