@@ -31,7 +31,7 @@ preferred_sources:
   - Public sector digital - negd.gov.in, dic.gov.in/careers, nic.in, nha.gov.in, uidai.gov.in, meity.gov.in, state e-governance societies
   - PhD admissions - official institute admission pages only, with the application deadline
 
-avoid_keywords: ["unpaid", "commission only", "sales executive", "telecaller"]
+avoid_keywords: ["unpaid", "commission only", "sales executive", "telecaller", "conservation", "urban design", "urban planning", "architecture & planning"]
 
 blocked_domains: []      # e.g. ["somespamjobsite.com"]
 

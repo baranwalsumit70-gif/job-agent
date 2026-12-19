@@ -343,6 +343,9 @@ def main():
     for j in all_jobs:
         if not j.get("url") or not j.get("title"):
             continue
+        text = " ".join(str(j.get(k, "")) for k in ("title", "company", "why")).lower()
+        if any(w.lower() in text for w in cfg.get("avoid_keywords", [])):
+            continue
         j["url"] = normalize_url(j["url"])
         try:
             j["fit_score"] = int(float(j.get("fit_score") or 0))
