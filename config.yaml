@@ -94,7 +94,7 @@ searches:
       - Employment News latest notifications
     locations: ["India"]
     instructions: |
-      Open central govt / PSU / autonomous-body recruitment for which a B.Tech (Electronics)
+      Open central govt / PSU / autonomous-body recruitment for which a B.Tech (Mechanical)
       + M.Des graduate born in 1997 is eligible: UPSC posts, SSC, PSUs, Digital India / MeitY /
       NeGD UX roles, C-DAC, ISRO, DRDO. Include the last date to apply and check the age limit.
       Skip notifications whose last date has passed.
@@ -112,7 +112,7 @@ searches:
       Project Associate, Project Assistant, Research Associate, JRF/SRF, Project Engineer and
       Project Scientist posts in sponsored research projects at IITs, IIITs, NITs, CSIR/DRDO/C-DAC
       labs and central universities. Fields - design, UX/HCI, interaction design, AR/VR, product
-      design, electronics + design. M.Des + B.Tech (Electronics) holder. Include last date.
+      design, mechanical + design. M.Des + B.Tech (Mechanical) holder. Skip posts that need ECE/EE/CS/Physics only. Include last date.
       Prefer North India. Skip posts whose last date has passed.
 
   - name: Public Sector UI/UX

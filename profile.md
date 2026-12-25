@@ -7,7 +7,7 @@
 
 ## Education
 - M.Des, IIT Guwahati, Department of Design (2024 to Jan 2026)
-- B.Tech, KIET Group of Institutions (2016 to 2020)
+- B.Tech in Mechanical Engineering, KIET Group of Institutions (2016 to 2020)
 
 ## Experience (about 3 years in design overall)
 - Product Design Intern, TVARAH (full-time remote, Jan to Jul 2026): end-to-end product design up to dev handoff
@@ -18,7 +18,7 @@
 
 ## Skills
 UX research, interaction design, UI design, Figma, prototyping, design systems, AI product design
-(LLM/agent UX), Adobe Illustrator and InDesign, branding, electronics background, OSP/FTTH design.
+(LLM/agent UX), Adobe Illustrator and InDesign, branding, mechanical engineering background, OSP/FTTH design.
 Side projects: FiberDraft (browser-based FTTH auto-design tool), real-time call translator app,
 health-records app.
 
