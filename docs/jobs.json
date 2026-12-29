@@ -1,21 +1,5 @@
 [
  {
-  "title": "Product Designer",
-  "company": "SkyFi",
-  "location": "Remote (Worldwide, India eligible)",
-  "url": "https://remotive.com/remote/jobs/design/product-designer-4436354",
-  "source": "Remotive",
-  "posted": "27 Dec 2026",
-  "deadline": "",
-  "salary": "USD 105,000-130,000 per year",
-  "experience": "3-5 years",
-  "fit_score": 7,
-  "why": "Fully remote worldwide product role with strong pay; satellite-imaging/data platform",
-  "next_step": "Apply on Remotive with portfolio; highlight end-to-end product work and data-heavy UX",
-  "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-29"
- },
- {
   "title": "Product Designer (Worldwide Remote)",
   "company": "SafetyWing",
   "location": "Remote (Anywhere in the world)",
@@ -29,7 +13,9 @@
   "why": "Remote-anywhere product designer role at a global remote-first insurtech; open to India",
   "next_step": "Check experience bar on the page, then apply with portfolio",
   "category": "AI / Product / UI-UX Designer",
-  "found": "2026-12-29"
+  "found": "2026-12-29",
+  "verified": "2026-12-29",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "UKSSSC Graduate Level Group-C Recruitment 2026 (293 posts, Advt 87/UKSSSC/2026)",
@@ -45,7 +31,9 @@
   "why": "Government posts in North India open to any graduate; check post-wise age and extra skills",
   "next_step": "Read post-wise eligibility in notice, register on sssc.uk.gov.in before 10 Jan 2027",
   "category": "Government Recruitment",
-  "found": "2026-12-29"
+  "found": "2026-12-29",
+  "verified": "2026-12-29",
+  "verify_note": "HTTP 200"
  },
  {
   "title": "Project Associate-I(b) - TribeEyeAI (portable Edge-AI eye-care device), Dept of Management Sciences",
@@ -62,7 +50,7 @@
   "next_step": "Read Advt P.Rect./R&D/2026/254 and apply online before 04 Jan 2027",
   "category": "Project Associate / Research",
   "found": "2026-12-28",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -80,7 +68,7 @@
   "next_step": "Apply via the Design Tokri portal with portfolio, resume, notice period and expected CTC",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-27",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -98,7 +86,7 @@
   "next_step": "Open the notice, confirm eligibility, and email the application before 30 Dec",
   "category": "Project Associate / Research",
   "found": "2026-12-26",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -116,7 +104,7 @@
   "next_step": "Check eligibility in the notice and apply before 30 Dec",
   "category": "Project Associate / Research",
   "found": "2026-12-26",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -134,7 +122,7 @@
   "next_step": "Apply only if GATE-qualified; email the PI by 03 Jan 2027 (11:59 PM)",
   "category": "Project Associate / Research",
   "found": "2026-12-26",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -152,7 +140,7 @@
   "next_step": "Apply via the listing with portfolio baranwaldesign.online; highlight mobile app case studies",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-25",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -170,7 +158,7 @@
   "next_step": "Read the official notice and email the application to p_rect@iitk.ac.in before 06 Jan 2027",
   "category": "Project Associate / Research",
   "found": "2026-12-25",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -188,7 +176,7 @@
   "next_step": "Apply on the listing with portfolio baranwaldesign.online",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-24",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -206,7 +194,7 @@
   "next_step": "Apply via Design Tokri portal / contact POC",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-24",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -224,7 +212,7 @@
   "next_step": "Apply with product case studies",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-24",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -242,7 +230,7 @@
   "next_step": "Find role on zendesk.com/jobs and apply",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-24",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -260,7 +248,7 @@
   "next_step": "Email Form IRD/REC-4 with advt no. in subject before 1 Jan 2027, 5 PM",
   "category": "Project Associate / Research",
   "found": "2026-12-24",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -278,7 +266,7 @@
   "next_step": "Email CV, research + teaching statements and 3 referees to dean_faculty@dau.ac.in (subject: Application for Faculty Position in Intelligent UX Design)",
   "category": "Teaching / Design Faculty",
   "found": "2026-12-22",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -296,7 +284,7 @@
   "next_step": "Check Design dept shortlisting criteria and apply on ecampus.iitd.ac.in/PGADM before 31 Jan",
   "category": "PhD Admissions",
   "found": "2026-12-21",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -314,7 +302,7 @@
   "next_step": "Apply via GLS University online portal (glsuniversity.ac.in) before 31 Dec; confirm the design posts in the official notice",
   "category": "Teaching / Design Faculty",
   "found": "2026-12-20",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -332,7 +320,7 @@
   "next_step": "Open the IITK notice, check apply method (online/email, ref SCDT/FlexE/207) and apply by 1 Jan 2027",
   "category": "Project Associate / Research",
   "found": "2026-12-20",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -350,7 +338,7 @@
   "next_step": "Apply; mention IQGeo/Aramis learning if needed",
   "category": "OSP Fiber / Redline Engineer",
   "found": "2026-12-19",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -368,7 +356,7 @@
   "next_step": "Apply on company site; show Boli app case study",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-19",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -386,7 +374,7 @@
   "next_step": "Apply with portfolio",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-19",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -404,7 +392,7 @@
   "next_step": "Check deadline on careers.nid.edu and apply",
   "category": "Teaching / Design Faculty",
   "found": "2026-12-19",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -422,7 +410,7 @@
   "next_step": "Apply",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-19",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -440,7 +428,7 @@
   "next_step": "Apply",
   "category": "OSP Fiber / Redline Engineer",
   "found": "2026-12-19",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  },
  {
@@ -458,7 +446,7 @@
   "next_step": "Apply",
   "category": "AI / Product / UI-UX Designer",
   "found": "2026-12-19",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "verify_note": "HTTP 200"
  }
 ]
