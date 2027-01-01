@@ -1,0 +1,47 @@
+[
+  {
+    "title": "PhD - School of Design (rolling admission)",
+    "company": "IIT Jodhpur",
+    "location": "Jodhpur, Rajasthan",
+    "url": "https://iitj.ac.in/PageImages/Gallery/02-2026/IIT-Jodhpur-Ph.D.-Admission-Rolling-Basis-639068497567452885.pdf",
+    "source": "iitj.ac.in (official rolling PhD notice)",
+    "posted": "Rolling (open all year)",
+    "deadline": "20 Apr 2027",
+    "salary": "Fellowship as per MoE norms (GATE/CEED exempt for M.Des in School of Design)",
+    "experience": "M.Des (60%) qualifies; no experience needed for full-time regular",
+    "fit_score": 8,
+    "why": "Design PhD in North India that accepts M.Des without GATE, open on a rolling basis",
+    "next_step": "Pick a faculty supervisor in the School of Design, then apply at erponline.iitj.ac.in (fee Rs 300) before 20 Apr for the July semester",
+    "category": "PhD Admissions"
+  },
+  {
+    "title": "Telecommunications Designer (FTTx/HFC) - India, Remote",
+    "company": "Jobgether (for a partner telecom firm)",
+    "location": "Remote (India)",
+    "url": "https://www.jobtarget.com/jobs/jt-lhp43weub8/telecommunications-designer-india",
+    "source": "JobTarget",
+    "posted": "New (exact date not shown)",
+    "deadline": "",
+    "salary": "Not shown",
+    "experience": "1-8 years telecom design (FTTx, HFC); AutoCAD; ArcGIS/MicroStation a plus",
+    "fit_score": 7,
+    "why": "Remote FTTH design role matching his Congruex OSP experience",
+    "next_step": "Apply with the OSP/redline CV; mention FiberDraft automation tool",
+    "category": "OSP Fiber / Redline Engineer"
+  },
+  {
+    "title": "Permit Design Engineer (OSP telecom)",
+    "company": "Pearce Services",
+    "location": "India",
+    "url": "https://job-boards.greenhouse.io/psg/jobs/5238561008",
+    "source": "Greenhouse (company ATS)",
+    "posted": "New (exact date not shown)",
+    "deadline": "",
+    "salary": "Not shown",
+    "experience": "Years not stated; AutoCAD, Bluebeam, GIS, utility permitting, OSP design",
+    "fit_score": 6,
+    "why": "OSP telecom design + permitting at a US fiber firm with India team",
+    "next_step": "Apply via Greenhouse; highlight CAD/GIS drafting and QC work",
+    "category": "OSP Fiber / Redline Engineer"
+  }
+]
